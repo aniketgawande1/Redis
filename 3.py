@@ -14,3 +14,17 @@ r.hset (
         "city": "Nagpur"
     }
 )
+print(r.hgetall("user:1"))
+
+r.rpush("cart","milk")
+r.rpush("cart", "Bread")
+r.rpush("cart", "Eggs")
+
+print(r.lrange("cart",0,-1))
+
+r.sadd("skills", "Python")
+r.sadd("skills", "Redis")
+r.sadd("skills", "Docker")
+r.sadd("skills", "Python")
+
+print(r.smembers("skills"))
